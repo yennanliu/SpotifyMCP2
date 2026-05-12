@@ -36,7 +36,7 @@ async function main() {
     process.exit(1);
   }
 
-  const redirectUri = 'http://localhost:3000/callback';
+  const redirectUri = 'http://127.0.0.1:3000/callback';
 
   const spotifyApi = new SpotifyWebApi({
     clientId: clientId.trim(),
@@ -112,7 +112,7 @@ async function main() {
         console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
         console.log(`SPOTIFY_CLIENT_ID=${clientId.trim()}`);
         console.log(`SPOTIFY_CLIENT_SECRET=${clientSecret.trim()}`);
-        console.log('SPOTIFY_REDIRECT_URI=http://localhost:3000/callback');
+        console.log('SPOTIFY_REDIRECT_URI=http://127.0.0.1:3000/callback');
         console.log(`SPOTIFY_REFRESH_TOKEN=${data.body.refresh_token}`);
         console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n');
 

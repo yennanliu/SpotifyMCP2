@@ -60,7 +60,7 @@ Claude Desktop → MCP stdio transport → src/index.ts (tool router)
 ```
 SPOTIFY_CLIENT_ID
 SPOTIFY_CLIENT_SECRET
-SPOTIFY_REDIRECT_URI   # must match Spotify Dashboard (default: http://localhost:3000/callback)
+SPOTIFY_REDIRECT_URI   # must match Spotify Dashboard (default: http://127.0.0.1:3000/callback)
 SPOTIFY_REFRESH_TOKEN  # obtained once via get-refresh-token.js
 ```
 
@@ -79,7 +79,7 @@ Run `node get-refresh-token.js` to perform the initial OAuth flow and obtain a r
       "env": {
         "SPOTIFY_CLIENT_ID": "...",
         "SPOTIFY_CLIENT_SECRET": "...",
-        "SPOTIFY_REDIRECT_URI": "http://localhost:3000/callback",
+        "SPOTIFY_REDIRECT_URI": "http://127.0.0.1:3000/callback",
         "SPOTIFY_REFRESH_TOKEN": "..."
       }
     }

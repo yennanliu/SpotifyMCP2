@@ -45,3 +45,18 @@ doesn't exist):
 }
 
 Then fully quit and reopen Claude Desktop (Cmd+Q, not just close the window).
+
+
+Step 5 - exit and check if MCP install installed
+
+```
+⏺ Done. Now:
+
+1. Quit Claude Desktop completely — press Cmd+Q (not just close the window)
+2. Reopen Claude Desktop
+
+Once it's back, you should see a hammer icon (tools) in the chat input area indicating MCP tools
+are loaded. You can test it by asking Claude Desktop:
+1. "What's currently playing on Spotify?"
+2. "Search for songs by The Beatles".
+```
